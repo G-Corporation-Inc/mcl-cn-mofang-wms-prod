@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="55da54c9-6029-4ac2-8a8f-b5de85569fd9" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="https://mfwcf-shfs-uat-i.intf.fulfillment.maersk.com.cn/AdminService/AdminService.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="AdminService1.wsdl" MetadataType="Wsdl" ID="f5b1135e-b8db-46af-bf4b-772b05640455" SourceId="1" SourceUrl="https://mfwcf-shfs-uat-i.intf.fulfillment.maersk.com.cn/AdminService/AdminService.svc?wsdl" />
+    <MetadataFile FileName="AdminService5.xsd" MetadataType="Schema" ID="9c20493e-3292-45f9-be90-ab51c793f206" SourceId="1" SourceUrl="https://mfwcf-shfs-uat-i.intf.fulfillment.maersk.com.cn/AdminService/AdminService.svc?xsd=xsd2" />
+    <MetadataFile FileName="AdminService51.xsd" MetadataType="Schema" ID="a2fec634-6094-436f-bc9b-aebd509410d6" SourceId="1" SourceUrl="https://mfwcf-shfs-uat-i.intf.fulfillment.maersk.com.cn/AdminService/AdminService.svc?xsd=xsd3" />
+    <MetadataFile FileName="AdminService52.xsd" MetadataType="Schema" ID="2126ac6a-1ef8-4c80-b02c-f8859b0ca79f" SourceId="1" SourceUrl="https://mfwcf-shfs-uat-i.intf.fulfillment.maersk.com.cn/AdminService/AdminService.svc?xsd=xsd0" />
+    <MetadataFile FileName="AdminService53.xsd" MetadataType="Schema" ID="0a9b8dd8-d77d-4588-8ba6-a5d9af814d4e" SourceId="1" SourceUrl="https://mfwcf-shfs-uat-i.intf.fulfillment.maersk.com.cn/AdminService/AdminService.svc?xsd=xsd1" />
+    <MetadataFile FileName="AdminService54.xsd" MetadataType="Schema" ID="046590e8-45e4-44db-a126-9d43db9369b7" SourceId="1" SourceUrl="https://mfwcf-shfs-uat-i.intf.fulfillment.maersk.com.cn/AdminService/AdminService.svc?xsd=xsd4" />
+    <MetadataFile FileName="AdminService1.disco" MetadataType="Disco" ID="31812093-ea35-414e-bc97-bf1265d4b3a4" SourceId="1" SourceUrl="https://mfwcf-shfs-uat-i.intf.fulfillment.maersk.com.cn/AdminService/AdminService.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

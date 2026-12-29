@@ -1,0 +1,32 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Bb]in/
+[Oo]bj/
+[Bb]uild[Ll]og.*
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vspscc
+*.vssscc
+*.licx
+*.gpState
+*.cache
+
+# NuGet
+*.nupkg
+
+# Test results
+[Tt]est[Rr]esult*/
+*.VisualState.xml
+TestResult.xml
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+.DS_Store
