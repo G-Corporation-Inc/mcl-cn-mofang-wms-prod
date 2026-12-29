@@ -20,6 +20,7 @@
 
 # NuGet
 *.nupkg
+packages/
 
 # Test results
 [Tt]est[Rr]esult*/
